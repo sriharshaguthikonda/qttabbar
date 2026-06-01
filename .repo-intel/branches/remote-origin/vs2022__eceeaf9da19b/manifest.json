@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "0.1.0",
+  "repo": {
+    "id": "sriharshaguthikonda__qttabbar",
+    "root": ".",
+    "remoteUrl": "https://github.com/sriharshaguthikonda/qttabbar.git",
+    "defaultBranch": "vs2022",
+    "localPaths": [
+      ".github",
+      ".gitignore",
+      "01build_release.bat",
+      "02build_sonar.bat",
+      "BUILD.txt",
+      "BandObjectLib",
+      "CHANGES.txt",
+      "CONTRIBUTING.md",
+      "Honeyview_Windows_Explorer_Icon.svg.png",
+      "Installer",
+      "InstallerHelper",
+      "JetBrains.dotTrace.web.exe",
+      "LICENSE.txt",
+      "Lng_QTTabBar_br.xml",
+      "Lng_QTTabBar_de.xml",
+      "Lng_QTTabBar_en.xml",
+      "Lng_QTTabBar_zh.xml",
+      "MinHook",
+      "NotifyPropertyWeaverVsPackage.vsix",
+      "Plugins",
+      "QTHookLib",
+      "QTPluginLib",
+      "QTTabBar",
+      "QTTabBar Rebirth.sln",
+      "QTTabBar Rebirth.snk",
+      "QTTabBar.doc",
+      "README.md",
+      "README_zh.md",
+      "Register",
+      "SECURITY.md",
+      "SetHome",
+      "SonarLint.VSIX-4.21.0.16909-2019.vsix",
+      "TODOS.txt",
+      "Tools",
+      "Votive2010.vsix",
+      "Windows_Explorer_Icon.svg.png",
+      "_config.yml",
+      "appveyor.yml",
+      "latestversion.txt",
+      "notifypropertyweaver.1.9.0.nupkg",
+      "restart explorer.bat",
+      "tool.png",
+      "\u6e05\u7406.bat"
+    ]
+  },
+  "sourceState": {
+    "commit": "eceeaf9da19b12fc3cc90cd0f8eb68c251029150",
+    "branch": "vs2022",
+    "dirty": false,
+    "generatedForCommit": "eceeaf9da19b12fc3cc90cd0f8eb68c251029150"
+  },
+  "policy": {
+    "profile": "basic",
+    "sensitivity": "private",
+    "committedArtifacts": [
+      "manifest"
+    ],
+    "allowMemoryPointer": false,
+    "allowGraphPilots": false,
+    "runOnPush": false
+  },
+  "generatedAt": "2026-06-01T04:10:08.669141Z",
+  "toolRuns": [
+    {
+      "id": "repomix.basic",
+      "tool": "repomix",
+      "mode": "basic",
+      "status": "skipped",
+      "outputRef": "artifacts/repomix/repo-map.json",
+      "warnings": [
+        "Repomix is unavailable on PATH.",
+        "Suggested command: `npx repomix --output artifacts/repomix/repo-map.json`.",
+        "Repomix output is a native artifact and is not committed by default.",
+        "Bare `npx` does not prove Repomix is installed; install `repomix` or verify it explicitly."
+      ]
+    },
+    {
+      "id": "aider.basic",
+      "tool": "aider",
+      "mode": "basic",
+      "status": "skipped",
+      "outputRef": "artifacts/aider/repo-map-guidance.md",
+      "warnings": [
+        "Aider records repo-map guidance without forcing an interactive run.",
+        "Aider is unavailable on PATH.",
+        "Baseline guidance output lives in an artifact path and is not committed by default."
+      ]
+    },
+    {
+      "id": "serena.basic",
+      "tool": "serena",
+      "mode": "basic",
+      "status": "skipped",
+      "outputRef": "artifacts/serena/symbols.json",
+      "warnings": [
+        "Serena records symbol-navigation guidance without auto-configuring global state.",
+        "Serena is unavailable on PATH and no command override is configured.",
+        "Symbol-navigation output lives in an artifact path and is not committed by default."
+      ]
+    }
+  ],
+  "artifacts": {
+    "manifestPath": ".repo-intel/manifest.json",
+    "summaryPath": ".repo-intel/summary.md",
+    "nativeOutputs": [
+      {
+        "name": "repomix",
+        "path": "artifacts/repomix/repo-map.json",
+        "kind": "native"
+      },
+      {
+        "name": "aider",
+        "path": "artifacts/aider/repo-map-guidance.md",
+        "kind": "native"
+      },
+      {
+        "name": "serena",
+        "path": "artifacts/serena/symbols.json",
+        "kind": "native"
+      },
+      {
+        "name": "repo-map-full",
+        "path": "artifacts/repo-map/repo-map-full.json",
+        "kind": "native"
+      }
+    ],
+    "workflowArtifacts": []
+  },
+  "contextLevels": {
+    "level0": "identity",
+    "level1": "summary",
+    "level2": "importantFiles",
+    "level3": "symbols",
+    "level4": "fullExport"
+  },
+  "staleness": "current",
+  "security": {
+    "ignorePolicy": ".repo-map-ignore",
+    "secretScanStatus": "skipped",
+    "sizeGateStatus": "skipped"
+  }
+}

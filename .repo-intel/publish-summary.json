@@ -1,0 +1,32 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/qttabbar",
+    "generatedAt":  "2026-06-01T06:23:04.8663807Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  3,
+    "totalBytes":  15258833,
+    "maps":  [
+                 {
+                     "name":  "copilot/fix-420",
+                     "ref":  "refs/remotes/origin/copilot/fix-420",
+                     "commit":  "292443f83c40ed7f5be5b72eeb631f1a8091e3ac",
+                     "path":  ".repo-intel/branches/remote-origin/copilot-fix-420__292443f83c40/repo-map-full.json",
+                     "bytes":  5831683
+                 },
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "28c649d8caaa36cb26356900d326af1e6327646a",
+                     "path":  ".repo-intel/branches/remote-origin/master__28c649d8caaa/repo-map-full.json",
+                     "bytes":  5825629
+                 },
+                 {
+                     "name":  "vs2022",
+                     "ref":  "refs/remotes/origin/vs2022",
+                     "commit":  "eceeaf9da19b12fc3cc90cd0f8eb68c251029150",
+                     "path":  ".repo-intel/branches/remote-origin/vs2022__eceeaf9da19b/repo-map-full.json",
+                     "bytes":  3589545
+                 }
+             ]
+}
